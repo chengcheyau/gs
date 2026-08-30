@@ -1,0 +1,6 @@
+{
+  "name": "小學五年級科學科：月相變化 3D 互動探索與遊戲",
+  "description": "專為香港小學五年級科學課程設計的「月相變化」3D立體互動教學模型及趣味遊戲，全方位掌握日地月運行、農曆月相規律與破除迷思。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

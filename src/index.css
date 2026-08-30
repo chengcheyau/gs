@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #020617;
+    color: #f8fafc;
+    font-family: 'Outfit', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 18s linear infinite;
+}
+
+/* Glowing utilities for Vibrant Palette */
+.glow-yellow-sm {
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+}
+
+.glow-yellow-lg {
+  box-shadow: 0 0 35px rgba(250, 204, 21, 0.5);
+}
+
+.glow-blue-sm {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+.glow-blue-lg {
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.5);
+}
+
